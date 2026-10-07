@@ -38,9 +38,6 @@ require("oil").setup({
     -- "size",
     -- "mtime",
   },
-  float = {
-	  padding = 5,
-  },
 })
 
 local animate = require('mini.animate')

@@ -35,6 +35,6 @@ vim.keymap.set('n', '<leader>fb', MiniPick.builtin.buffers, {
   desc = 'Open buffer picker'
 })
 
-vim.keymap.set('n', '<leader>-', function() vim.cmd('Oil --float') end, {
+vim.keymap.set('n', '<leader>-', function() vim.cmd('Oil') end, {
   desc = 'Open file explorer'
 })
