@@ -17,6 +17,5 @@ PROMPT='%B%(!.#.$)%b '
 
 alias ls='ls --color=auto'
 alias grep='grep --color=auto'
-source "$HOME/.cargo/env"
 export EDITOR=nvim
 export MANPAGER="nvim +Man!"
